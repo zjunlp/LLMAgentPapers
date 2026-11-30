@@ -1125,6 +1125,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Miles Q. Li, Benjamin C. M. Fung, Martin Weiss, Pulei Xiong, Khalil Al-Hussaeni, Claude Fachkha.* [[abs](https://arxiv.org/abs/2512.20798)] [[code](https://github.com/McGill-DMaS/ODCV-Bench)], 2025.12
 
+23. **Over-Searching in Search-Augmented Large Language Models**
+
+    *Roy Xie, Deepak Gopinath, David Qiu, Dong Lin, Haitian Sun, Saloni Potdar, Bhuwan Dhingra.* [[abs](https://arxiv.org/abs/2601.05503)] [[code](https://github.com/apple/ml-over-searching)] [[dataset](https://github.com/ruoyuxie/OversearchQA)], 2026.1
+
 ###  Types of Tools
 
 |      Types      | Tools                                                        |
