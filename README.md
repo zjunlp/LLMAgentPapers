@@ -664,6 +664,10 @@ Must-read Papers on Large Language Model Agents.
 7. **More Methods, Better Agents? A Reality Check on Self-Distillation in Agentic Reinforcement Learning**
 
    *Linhao Zhong, Bozhen Fang, Xuehao Wang, Duochao Shi, Zekai Luo, Guangming Yao, Yi Yuan, Hao Chen, Jingdong Chen, Chunhua Shen* [[abs](https://arxiv.org/abs/2610.19789)][[code](https://github.com/aim-uofa/Self-Distillation-AgentRL)], 2026.10
+
+8. **ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization**
+
+   *Huawei Lin, Jinting Liu, Tongyan Wang, Xuyang Chen, Ruihua Shi, Zhichao Xu, Jiaxin Qin, Guoshenghui Zhao, Baijian Yang, Yingjie Victor Chen, Tan Yu, Weijie Zhao.* [[abs](https://arxiv.org/abs/2611.21605)][[code](https://github.com/huawei-lin/ViRA)], 2026.11
    
 ### 🤖💬🤖 Multiple Agents
 
@@ -873,6 +877,10 @@ Must-read Papers on Large Language Model Agents.
 10. **Stay Focused: Problem Drift in Multi-Agent Debate**
 
     *Jonas Becker, Lars Benedikt Kaesberg, Andreas Stephan, Jan Philip Wahle, Terry Ruas, Bela Gipp.* [[abs](https://arxiv.org/abs/2502.19559)], 2025.2
+
+11. **LatComm: Reusable Context Compression for Latent Communication between Large Language Models**
+
+    *Huawei Lin, Jinting Liu, Tan Yu, Weijie Zhao.* [[abs](https://arxiv.org/abs/2610.26840)] [[code](https://github.com/huawei-lin/LatComm)], 2026.10
    
 ---
 
