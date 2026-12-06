@@ -102,11 +102,15 @@ Must-read Papers on Large Language Model Agents.
 
    *Chaoyue He, Xin Zhou, Di Wang, Hong Xu, Wei Liu, Chunyan Miao.* [[abs](https://www.preprints.org/manuscript/202603.1756/v2)], 2026.3
 
-11. **LLM Agents: A Survey**
+11. **What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification**
+
+   *Xingyu Ren, Youran Sun, Chugang Yi, Kejia Zhang, Jiaxuan Guo, Jianda Du, Haizhao Yang.* [[abs](https://doi.org/10.21203/rs.3.rs-10060294/v1)], 2026.7
+
+12. **LLM Agents: A Survey**
 
    *Jungseob Lee.* [[abs](https://www.preprints.org/manuscript/202608.0265/v1)], 2026.8
 
-12. **The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents**
+13. **The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents**
 
    *Jungseob Lee, Chanjun Park.* [[abs](https://ssrn.com/abstract=7186738)], 2026.8
    
