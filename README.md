@@ -672,6 +672,10 @@ Must-read Papers on Large Language Model Agents.
 8. **ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization**
 
    *Huawei Lin, Jinting Liu, Tongyan Wang, Xuyang Chen, Ruihua Shi, Zhichao Xu, Jiaxin Qin, Guoshenghui Zhao, Baijian Yang, Yingjie Victor Chen, Tan Yu, Weijie Zhao.* [[abs](https://arxiv.org/abs/2611.21605)][[code](https://github.com/huawei-lin/ViRA)], 2026.11
+
+9. **Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks**
+
+   *Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke, Shuyi Wang, Felix Schwarzfischer, Ria Rosenauer, Min Chen, Xu Huang, Ben Burtenshaw, Carrie Chen, Patrick Butler, Binxu Li, Wenbo Chen, Hanchung Lee* [[abs](https://arxiv.org/abs/2612.07814)], 2026.12
    
 ### 🤖💬🤖 Multiple Agents
 
