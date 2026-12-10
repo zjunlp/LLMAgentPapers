@@ -1145,6 +1145,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Roy Xie, Deepak Gopinath, David Qiu, Dong Lin, Haitian Sun, Saloni Potdar, Bhuwan Dhingra.* [[abs](https://arxiv.org/abs/2601.05503)] [[code](https://github.com/apple/ml-over-searching)] [[dataset](https://github.com/ruoyuxie/OversearchQA)], 2026.1
 
+24. **HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?**
+
+    *Yuhao Wu, Jingyuan Zhang, Jiajun Shi, Xinping Lei, Qingshui Gu, Yuxuan Zhang, Zexuan Wang, Chen He, Chen Huang, Maojia Song, Zhiyuan Zeng, Shaowen Wang, Jinkai Liu, Yunfeng Shi, Jiaheng Liu, Shen Yan, Wenhao Huang, Ge Zhang, Wenxuan Zhang.* [[abs](https://arxiv.org/abs/2609.01437)], 2026.9
+
 ###  Types of Tools
 
 |      Types      | Tools                                                        |
