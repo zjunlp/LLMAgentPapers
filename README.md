@@ -637,6 +637,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Ido Levy, Segev Shlomov, Avi Yaeli, Nir Mashkif, Asaf Adi, Yinon Goldstein, Eilam Shapira, Leshem Choshen.* [[abs](https://arxiv.org/abs/2602.16429)][[code](https://github.com/dolev31/TabAgent)], 2026.2
 
+29. **Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization**
+
+    *Xuanqi Zhang, Ruinan Jin, Running Yang, Yuxuan Zhang, Minghui Chen, Wenlong Deng, Xiaoxiao Li.* [[abs](https://arxiv.org/abs/2609.34151)], 2026.9
+
     
 
 #### RL training. 🧠📈
