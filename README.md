@@ -1008,6 +1008,18 @@ Must-read Papers on Large Language Model Agents.
 
     *Stephen Chung, Wenyu Du, William J. Wesley.* [[abs](https://arxiv.org/abs/2608.23691)] [[code](https://github.com/dualverse-ai/station)], 2026.8
 
+20. **AIDE: AI-Driven Exploration in the Space of Code**
+
+    *Zhengyao Jiang, Dominik Schmidt, Dhruv Srikanth, Dixing Xu, Ian Kaplan, Deniss Jacenko, Yuxiang Wu.* [[abs](https://arxiv.org/abs/2502.13138)] [[code](https://github.com/WecoAI/aideml)], 2025.2
+
+21. **AutoData: Agentic Search for Pre-training Data Selection**
+
+    *Yan Meng, Dhruv Srikanth, Bingchen Zhao, Zhengyao Jiang, Yuxiang Wu.* [[abs](https://arxiv.org/abs/2609.19754)] [[code](https://github.com/WecoAI/AutoData)], 2026.9
+
+22. **Recursive self-improvement of AI research agents**
+
+    *Dhruv Srikanth, Bingchen Zhao, Dixing Xu, Yuxiang Wu, Zhengyao Jiang.* [[abs](https://arxiv.org/abs/2609.26457)], 2026.9
+
 ### 🖼️ Framework
 
 1. **Agents: An Open-source Framework for Autonomous Language Agents**
@@ -1152,6 +1164,10 @@ Must-read Papers on Large Language Model Agents.
 24. **HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?**
 
     *Yuhao Wu, Jingyuan Zhang, Jiajun Shi, Xinping Lei, Qingshui Gu, Yuxuan Zhang, Zexuan Wang, Chen He, Chen Huang, Maojia Song, Zhiyuan Zeng, Shaowen Wang, Jinkai Liu, Yunfeng Shi, Jiaheng Liu, Shen Yan, Wenhao Huang, Ge Zhang, Wenxuan Zhang.* [[abs](https://arxiv.org/abs/2609.01437)], 2026.9
+
+25. **SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents**
+
+    *Bingchen Zhao, Dhruv Srikanth, Yuxiang Wu, Zhengyao Jiang.* [[abs](https://arxiv.org/abs/2605.21384)] [[code](https://github.com/WecoAI/SpecBench)], 2026.5
 
 ###  Types of Tools
 
