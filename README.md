@@ -1169,6 +1169,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Bingchen Zhao, Dhruv Srikanth, Yuxiang Wu, Zhengyao Jiang.* [[abs](https://arxiv.org/abs/2605.21384)] [[code](https://github.com/WecoAI/SpecBench)], 2026.5
 
+26. **Evaluating AI Agents on Open-Ended Computer Architecture Design**
+
+    *Chenyu Wang, Zishen Wan, Andrew Cheng, Minxing Chu, Steven Dillmann, Haebin Do, Varun Gohil, Haiyue Ma, Jeffrey Ma, Shvetank Prakash, Zhenting Qi, Jiahe Shi, Genhao Zhang, Yichong Zhang, Yiwei Zhao, David Brooks, Gu-Yeon Wei, Abraham Gonzalez, Akanksha Jain, Parthasarathy Ranganathan, Yilun Du, Vijay Janapa Reddi.* [[abs](https://arxiv.org/abs/2612.21142)] [[code](https://github.com/billwang485/ArchEval-Bench)], 2026.12
+
 ###  Types of Tools
 
 |      Types      | Tools                                                        |
