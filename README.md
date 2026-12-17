@@ -681,6 +681,14 @@ Must-read Papers on Large Language Model Agents.
 
    *Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke, Shuyi Wang, Felix Schwarzfischer, Ria Rosenauer, Min Chen, Xu Huang, Ben Burtenshaw, Carrie Chen, Patrick Butler, Binxu Li, Wenbo Chen, Hanchung Lee* [[abs](https://arxiv.org/abs/2612.07814)], 2026.12
    
+10. **Learning CLI Agents with Structured Action Credit under Selective Observation**
+
+    *Haoyang Su, Ying Wen* [[abs](https://arxiv.org/abs/2605.08013)][[code](https://github.com/Hoyant-Su/Agentic-RL-A3)], NeurIPS 2026
+
+11. **JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces**
+
+    *Haoyang Su, Weiran Huang* [[abs](https://arxiv.org/abs/2610.00437)][[code](https://github.com/Hoyant-Su/JevSpawn)], 2026.10
+
 ### 🤖💬🤖 Multiple Agents
 
 #### Task-Oriented Communication
