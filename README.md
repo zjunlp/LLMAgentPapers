@@ -266,6 +266,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Dhillon Andrew Kannabhiran.* [[paper](https://doi.org/10.5281/zenodo.18856658)] [[code](https://github.com/l33tdawg/sage)], 2026
 
+25. **The Generative Horizon: Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report**
+
+    *Rolando Bosch.* [[paper](https://doi.org/10.5281/zenodo.21659634)], 2026.7
+
 
 #### Planning. 🧩♟️
 
