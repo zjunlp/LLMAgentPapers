@@ -270,6 +270,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Rolando Bosch.* [[paper](https://doi.org/10.5281/zenodo.21659634)], 2026.7
 
+26. **EviLoom: Query-Time Evidence Weaving from Multimodal Memory**
+
+    *Dannong Xu, Xinjiang Wang, Jinglu Wang, Zongyu Guo, Yan Lu.* [[paper](https://arxiv.org/abs/2612.26268)] [[code](https://github.com/Danielxu0208/EviLoom)], 2026.12
+
 
 #### Planning. 🧩♟️
 
