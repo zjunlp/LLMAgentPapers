@@ -1074,6 +1074,10 @@ Must-read Papers on Large Language Model Agents.
 
    *Jonas Becker, Lars Benedikt Kaesberg, Niklas Bauer, Jan Philip Wahle, Terry Ruas, Bela Gipp.* [[abs](https://arxiv.org/abs/2509.11656)] [[code](https://github.com/Multi-Agent-LLMs/mallm)], 2025.9
 
+10. **OpenSkill: Open-World Self-Evolution for LLM Agents**
+
+    *Zhiling Yan, Dingjie Song, Hanrong Zhang, Wei Liang, Yuxuan Zhang, Yutong Dai, Lifang He, Philip S. Yu, Ran Xu, Xiang Li, Lichao Sun.* [[abs](https://arxiv.org/abs/2606.06741)] [[code](https://github.com/OpenLAIR/OpenSkill)], 2026.6
+
 
 
 ### 🔖 Others
