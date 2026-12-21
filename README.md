@@ -1036,6 +1036,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Dhruv Srikanth, Bingchen Zhao, Dixing Xu, Yuxiang Wu, Zhengyao Jiang.* [[abs](https://arxiv.org/abs/2609.26457)], 2026.9
 
+23. **AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation**
+
+    *Yuta Oshima, Ku Onoda, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, Hiroki Furuta.* [[abs](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)], ICLR 2027
+
 ### 🖼️ Framework
 
 1. **Agents: An Open-source Framework for Autonomous Language Agents**
