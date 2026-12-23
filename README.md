@@ -1040,6 +1040,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Yuta Oshima, Ku Onoda, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, Hiroki Furuta.* [[abs](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)], ICLR 2027
 
+24. **ExecuGraph: A Multi-Agent, Execution-Grounded Framework for Reliable Backend Code Synthesis with Large Language Models**
+
+    *Sai Deekshith Lekkala, Jothi Prabha Appadurai, Rohith Reddy Bellibatlu, Manpreet Singh.* [[abs](https://arxiv.org/abs/2607.20499)] [[code](https://github.com/rohithreddybc/execuGraph)], 2026.7
+
 ### 🖼️ Framework
 
 1. **Agents: An Open-source Framework for Autonomous Language Agents**
@@ -1196,6 +1200,18 @@ Must-read Papers on Large Language Model Agents.
 26. **Evaluating AI Agents on Open-Ended Computer Architecture Design**
 
     *Chenyu Wang, Zishen Wan, Andrew Cheng, Minxing Chu, Steven Dillmann, Haebin Do, Varun Gohil, Haiyue Ma, Jeffrey Ma, Shvetank Prakash, Zhenting Qi, Jiahe Shi, Genhao Zhang, Yichong Zhang, Yiwei Zhao, David Brooks, Gu-Yeon Wei, Abraham Gonzalez, Akanksha Jain, Parthasarathy Ranganathan, Yilun Du, Vijay Janapa Reddi.* [[abs](https://arxiv.org/abs/2612.21142)] [[code](https://github.com/billwang485/ArchEval-Bench)], 2026.12
+
+27. **Do Agent Benchmarks Do What They Say? An Executable-Contract Audit of Tool-Using Agent Environments**
+
+    *Rohith Reddy Bellibatlu, Zichong Wang, Anyu Pan, Wenbin Zhang.* [[abs](https://arxiv.org/abs/2609.37315)] [[code](https://github.com/rohithreddybc/tool-contract-conformance)], 2026.9
+
+28. **AgentFairBench: Do LLM Agents Discriminate When They Act?**
+
+    *Triveni Morla, Rohith Reddy Bellibatlu, Manpreet Singh, Manmeet Singh Kapoor.* [[abs](https://arxiv.org/abs/2606.16723)] [[code](https://github.com/rohithreddybc/AgentFairBench)], 2026.6
+
+29. **Same Patient, Different Order: Action-Level Reliability of Clinical LLM Agents Under Repeated Runs**
+
+    *Rohith Reddy Bellibatlu, Manpreet Singh, Zhoutian Han, Wenbin Zhang.* [[abs](https://arxiv.org/abs/2609.13582)], 2026.9
 
 ###  Types of Tools
 
