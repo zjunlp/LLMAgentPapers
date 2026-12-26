@@ -1088,6 +1088,19 @@ Must-read Papers on Large Language Model Agents.
 
 
 
+
+11. **ReGE: Stronger Agents through Experience Synthesis**
+
+    *Jiarong Liang, Yubo Wang, Zijie Liu, Yuxuan Zhang, Ping Nie, Wenhu Chen.* [[abs](https://arxiv.org/abs/2610.33861)], 2026.10
+
+12. **StopLoss: Teaching Agents to Predict Failure and Stop Early**
+
+    *Jiarong Liang, Xueguang Ma, Dongfu Jiang, Yuxuan Zhang, Ping Nie, Wenhu Chen.* [[abs](https://arxiv.org/abs/2610.25525)], 2026.10
+
+13. **WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?**
+
+    *Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, et al.* [[abs](https://arxiv.org/abs/2612.39766)] [[code](https://github.com/TIGER-AI-Lab/WebsiteBench)], 2026.12
+
 ### 🔖 Others
 
 1. **Enhancing Trust in LLM-Based AI Automation Agents: New Considerations and Future Challenges**
