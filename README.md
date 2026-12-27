@@ -171,6 +171,10 @@ Must-read Papers on Large Language Model Agents.
 13. **LLM Agents as Programmable Subjects: Assays and Benchmarks for Agentic Behavior and Alignment**
 
     *Gaurav Koley, Aditya Thiruvengadam* [[abs](https://www.preprints.org/manuscript/202510.0476)], 2025.10
+
+14. **Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind**
+
+    *Kejia Zhang, Youran Sun, Chugang Yi, Haizhao Yang.* [[abs](https://arxiv.org/abs/2608.00261)], 2026.8
     
 #### Memory. 💭💫
 
