@@ -1052,6 +1052,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Sai Deekshith Lekkala, Jothi Prabha Appadurai, Rohith Reddy Bellibatlu, Manpreet Singh.* [[abs](https://arxiv.org/abs/2607.20499)] [[code](https://github.com/rohithreddybc/execuGraph)], 2026.7
 
+25. **Weight-Space Model Pruning**
+
+    *Shreyas Fadnavis, Anirudh Rayas, Praitayini Kanakaraj, Felix Wyss.* [[abs](https://arxiv.org/abs/2612.32566)] [[models](https://huggingface.co/shreyas-fadnavis/weight-space-model-pruning)], 2026.12
+
 ### 🖼️ Framework
 
 1. **Agents: An Open-source Framework for Autonomous Language Agents**
