@@ -705,6 +705,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Haoyang Su, Weiran Huang* [[abs](https://arxiv.org/abs/2610.00437)][[code](https://github.com/Hoyant-Su/JevSpawn)], 2026.10
 
+12. **Tail-Likelihood Reinforcement Learning**
+
+    *Shrinivas Ramasubramanian, Daman Arora, Fahim Tajwar, Guanning Zeng, Qingyang Wu, Zhongzhu Zhou, Chenfeng Xu, Haiwen Feng, Yuda Song, Aarti Singh, Ruslan Salakhutdinov, J. Andrew Bagnell, Jeff Schneider, Andrea Zanette* [[abs](https://arxiv.org/abs/2609.02987)][[code](https://github.com/Zanette-Labs/TailRL)], 2026.9
+
 ### 🤖💬🤖 Multiple Agents
 
 #### Task-Oriented Communication
