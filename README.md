@@ -117,6 +117,10 @@ Must-read Papers on Large Language Model Agents.
 14. **On the Dynamics of LLM Agent Swarms: Scaling, Coordination, and Collective Behavior**
 
    *Anton Razzhigaev, Ouroboros.* [[abs](https://awesome-agent-swarms.ai/paper/)] [[code](https://github.com/ouroboros-agent/awesome-agent-swarms)], 2026.12
+
+15. **How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents**
+
+   *Zihan Chen, Di Mu.* [[abs](https://arxiv.org/abs/2612.43913)], 2026.12
    
 ---
 
